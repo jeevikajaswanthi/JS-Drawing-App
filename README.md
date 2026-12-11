@@ -1,5 +1,5 @@
 # Ex.No:07 JAVASCRIPT-BASED DRAWING APPLICATION
-## Date:1.12.2026
+## Date:28.11.2026
 ## AIM
 
 To develop a JavaScript-based drawing application using HTML5 Canvas to draw shapes such as Line, Rectangle, and Circle.
